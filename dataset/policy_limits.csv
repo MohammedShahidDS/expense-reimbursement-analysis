@@ -1,0 +1,31 @@
+department,claim_category,policy_limit_inr
+Engineering,Accommodation,8000
+Engineering,Meals,2000
+Engineering,Office Supplies,3000
+Engineering,Training,15000
+Engineering,Travel,12000
+Finance,Accommodation,7000
+Finance,Meals,2000
+Finance,Office Supplies,3500
+Finance,Training,18000
+Finance,Travel,10000
+HR,Accommodation,6000
+HR,Meals,1500
+HR,Office Supplies,4000
+HR,Training,12000
+HR,Travel,8000
+Marketing,Accommodation,10000
+Marketing,Meals,3000
+Marketing,Office Supplies,5000
+Marketing,Training,12000
+Marketing,Travel,15000
+Operations,Accommodation,6500
+Operations,Meals,1800
+Operations,Office Supplies,4500
+Operations,Training,10000
+Operations,Travel,9000
+Sales,Accommodation,12000
+Sales,Meals,3500
+Sales,Office Supplies,2000
+Sales,Training,10000
+Sales,Travel,20000
